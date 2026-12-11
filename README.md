@@ -98,6 +98,7 @@ with Large Language Models.
 - [The Prompt Index](https://www.thepromptindex.com/): A vast collection of carefully curated prompts, stimulating imagination and fueling creative endeavours.
 - [PromptDen](https://promptden.com): A growing list of thousands of prompts for both text and image generation. Free to explore, add your own, save your favorites and even create a profile page for prompt engineering.
 - [God Tier Prompts](https://www.godtierprompts.com): Discover the best prompts. A community-driven leaderboard where the best prompts rise to the top.
+- [Awesome AI Workouts](https://github.com/pastelift/awesome-ai-workouts): Copy-paste prompts for generating workout plans with ChatGPT, Claude, or Gemini, plus ready-made sample programs.
 
 ## Papers
 
