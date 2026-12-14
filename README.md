@@ -98,6 +98,7 @@ with Large Language Models.
 - [The Prompt Index](https://www.thepromptindex.com/): A vast collection of carefully curated prompts, stimulating imagination and fueling creative endeavours.
 - [PromptDen](https://promptden.com): A growing list of thousands of prompts for both text and image generation. Free to explore, add your own, save your favorites and even create a profile page for prompt engineering.
 - [God Tier Prompts](https://www.godtierprompts.com): Discover the best prompts. A community-driven leaderboard where the best prompts rise to the top.
+- [Health Vietnam Clinical & Nutrition Prompts](https://github.com/healthvietnam/healthvietnam.com/tree/main/prompts): Free CC BY 4.0 collection of 5 structured medical Q&A, blood-test interpretation (SI/mg-dL), WHO Asia-Pacific nutrition, blood pressure, and pregnancy prompts paired with 5 installable SKILL.md agent skills and a zero-auth Remote MCP server.
 
 ## Papers
 
