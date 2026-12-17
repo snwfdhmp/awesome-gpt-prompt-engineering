@@ -98,6 +98,7 @@ with Large Language Models.
 - [The Prompt Index](https://www.thepromptindex.com/): A vast collection of carefully curated prompts, stimulating imagination and fueling creative endeavours.
 - [PromptDen](https://promptden.com): A growing list of thousands of prompts for both text and image generation. Free to explore, add your own, save your favorites and even create a profile page for prompt engineering.
 - [God Tier Prompts](https://www.godtierprompts.com): Discover the best prompts. A community-driven leaderboard where the best prompts rise to the top.
+- [Sora Toolbox](https://sora-toolbox.net/prompts/): Free, no-signup library of 1,018 general prompts and 2,000 editable ecommerce photo & 15s video storyboard prompts in six languages.
 
 ## Papers
 
