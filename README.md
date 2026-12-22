@@ -175,6 +175,7 @@ with Large Language Models.
 - [Bumble-Prompts](https://bumble-prompts.vercel.app/): Let AI Write your bumble prompt.
 - [ChatGPT Prompt Generator](https://huggingface.co/spaces/merve/ChatGPT-prompt-generator): Generates ChatGPT prompts based on a BART model.
 - [PromptPerfect](https://promptperfect.jina.ai/): Prompt optimizer.
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver): Zero-dependency Rust CLI that locally compresses LLM prompts and context, estimates tokens, dedupes logs, and compacts JSON to reduce token usage.
 - [Hero GPT](https://hero.page/ai-prompts): AI Prompt Generator.
 - [TubePrompter](https://tubeprompter.com): Converts YouTube, TikTok, and Instagram videos into AI-ready prompts for Sora, Midjourney, and Runway using computer vision analysis.
 - [LMQL](https://github.com/eth-sri/lmql): Query language for programming large language models.
